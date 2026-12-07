@@ -1,0 +1,32 @@
+:root {
+  /* Colors */
+  --color-brand: #1565c0; /* Header, footer and buttons */
+  --color-hover: #1976d2; /* Hover state for buttons */
+  --color-sidebar: #292929; /* Sidebar background */
+  --color-selected: #ffd54f; /* Selected item background */
+  --color-surface: #f5f5f5; /* main content BG/Surface background */
+  --color-text: #171717; /* Dark text/Main text color */
+  --color-white: #ffffff; /* White text color */
+  --color-border: #000000; /* Border color */
+
+  /* Spacing */
+  --space-8: 8px; /* 0.5rem */
+  --space-16: 16px; /* 1rem */
+  --space-24: 24px; /* 1.5rem */
+
+  /* Border and radius */
+  --radius-4: 4px;
+  --radius-8: 8px;
+  --border-width: 2px;
+
+  /* Font families */
+  --font-heading: "Pixelify Sans", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  /* Font sizes */
+  --font-size-14: 14px; /* 0.875rem */
+  --font-size-16: 16px; /* 1rem */
+  --font-size-20: 20px; /* 1.25rem */
+  --font-size-24: 24px; /* 1.5rem */
+  --font-size-32: 32px; /* 2rem */
+}
