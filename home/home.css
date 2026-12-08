@@ -46,7 +46,7 @@ body{
 }
 
 .header-btn:hover {
-    background-color: #005f7f;
+    background-color: var(--color-hover);
 }
 
 .sidebar{
