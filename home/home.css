@@ -10,17 +10,20 @@ body{
 .header{
     display: flex;
     justify-content: space-between;
-    align-items: flex-start;
+    align-items: center;
     height: 150px;
     background-color: var(--color-brand);
     border: 1px solid var(--color-border);
 }
 
+.header-navigation {
+    margin-right: 5%;
+}
+
 .header-navigation ul {
     display: flex;
-    align-items: center;
-    justify-content: flex-end;
     gap: 20px;
+    font-size: min(1rem, 3vw);
     list-style: none;
     margin: 0;
     padding: 0;
@@ -28,7 +31,9 @@ body{
 }
 
 .title{
-    margin: 0px;
+    margin-left: 5%;
+    font-size: min(2rem, 5vw);
+    font-family: var(--font-heading);
     text-align: center;
     color: var(--color-white);
     text-shadow: 1px 1px 1px #000000;
@@ -163,4 +168,18 @@ body{
   .home-intro p:last-child {
     margin-bottom: 0;
   }
+
+  .header-navigation ul {
+    display: flex;
+    gap: 10px;
+    font-size: min(1rem, 3vw);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+.header-btn{
+    padding: 8px 12px;
+}
 }
