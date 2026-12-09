@@ -1,34 +1,57 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pixel Palace</title>
-    <link rel="stylesheet" href="./home/home.css">
-    <link rel="stylesheet" href="./styles/layout.css">
-    <link rel="stylesheet" href="./styles/root-variables.css">
-    <script src="./home/home.js" defer ></script>
-
-</head>
-<body>
-
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./home.css" />
+    <link rel="stylesheet" href="./styles/main.css" />
+    <script src="./home.js" defer></script>
+  </head>
+  <body>
     <header class="header">
-        <h1 class="title">My Website</h1>
-        <nav class="header-navigation">
-            <ul>
-                <li><a href="./games-platformer/platform.html" class="header-btn">platformer</a></li>
-                <li><a href="./games-shooter/shooter.html" class="header-btn">shooter</a></li>
-                <li><a href="./games-puzzle/puzzle.html" class="header-btn">puzzle</a></li>
-            </ul>
+      <h1 class="logo">GAME ZONE</h1>
 
-        </nav>
-        
-
+      <nav class="navbar">
+        <ul class="nav-list">
+          <li>
+            <a class="nav-link active" href="./index.html">Home</a>
+          </li>
+          <li>
+            <a class="nav-link" href="./games-platformer/platformer.html"
+              >Platformer Games</a
+            >
+          </li>
+          <li>
+            <a class="nav-link" href="./games-shooter/shooter.html"
+              >Shooter Games</a
+            >
+          </li>
+          <li>
+            <a class="nav-link" href="./games-puzzle/puzzle.html"
+              >Puzzle Games</a
+            >
+          </li>
+          <li>
+            <a class="nav-link" href="./about/about.html">About</a>
+          </li>
+        </ul>
+      </nav>
     </header>
+    <div class="page-content">
+      <aside class="sidebar">
+        <h2 class="sidebar-title">Game Library</h2>
 
-    <div class="page-layout">
-
-    <div class="sidebar"></div>
+        <ul class="sidebar-list">
+          <li>
+            <button class="sidebar-button">
+              Game list to be added dynamically from games.js
+            </button>
+          </li>
+        </ul>
+      </aside>
+      <main class="main-content">Here is our main content area.</main>
+    </div>
 
     <main class="main-content">
         <div class="home-content">
@@ -61,8 +84,7 @@
     </div>
 
     <footer class="footer">
-        <p></p>
+      <p>&copy; 2026 GAME ZONE. All rights reserved.</p>
     </footer>
-    
-</body>
+  </body>
 </html>
