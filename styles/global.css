@@ -56,6 +56,7 @@
 .sidebar {
   background-color: var(--color-sidebar);
   color: var(--color-white);
+  margin: 16px;
   padding: var(--space-16);
   border: var(--border-width) solid var(--color-border);
 }
