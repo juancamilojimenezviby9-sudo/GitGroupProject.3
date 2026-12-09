@@ -12,15 +12,6 @@ body {
   background-color: var(--color-surface);
 }
 
-/*.sidebar {
-  width: 260px;
-  flex-shrink: 0;
-}*/
-
-/*.main-content {
-  flex: 1;
-  min-width: 0;
-}/*
 /* Responsive selectors and properties */
 /* Adjust layout for tablets */
 @media (max-width: 1024px) {
@@ -32,16 +23,12 @@ body {
     flex-wrap: wrap;
     justify-content: center;
   }
-  sidebar {
-    width: 200px;
-  }
   /* Adjust layout for mobiles*/
   .page-content {
     flex-direction: column;
   }
   .sidebar {
     width: 100%;
-    box-sizing: border-box;
   }
   .sidebar-list {
     display: grid;
@@ -53,5 +40,6 @@ body {
   }
   .footer {
     font-size: var(--font-size-14);
+    margin-top: auto;
   }
 }
