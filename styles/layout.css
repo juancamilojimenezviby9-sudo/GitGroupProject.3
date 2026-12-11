@@ -12,6 +12,12 @@ body {
   background-color: var(--color-surface);
 }
 
+.main-content {
+  flex: 1;
+  min-width: 0;
+  padding: var(--space-24);
+}
+
 /* Responsive selectors and properties */
 /* Adjust layout for tablets */
 @media (max-width: 1024px) {
