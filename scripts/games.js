@@ -3,7 +3,7 @@
 // You may add more games, but your site MUST use these 9 games and these 3 genres.
 // Note: highscores are fictional "local arcade" records, not world records.
 
-const games = [
+ const games = [
   // ---------- PLATFORMER ----------
   {
     id: "super-mario-bros",
@@ -80,7 +80,7 @@ const games = [
       { player: "LASERLISA", score: 15420 },
       { player: "ALIENX", score: 7200 }
     ],
-    image: "images/space-invaders.jpg",
+    image: "space-invaders.jpg",
     sequel: "Space Invaders Part II"
   },
   {
@@ -99,7 +99,7 @@ const games = [
       { player: "BEEKEEPER", score: 120450 },
       { player: "STARFOX", score: 389000 }
     ],
-    image: "images/galaga.jpg",
+    image: "galaga.jpg",
     sequel: "Gaplus"
   },
   {
@@ -118,7 +118,7 @@ const games = [
       { player: "HYPERSPACE", score: 131780 },
       { player: "VECTORVIC", score: 76010 }
     ],
-    image: "images/asteroids.jpg",
+    image: "asteroids.jpg",
     sequel: "Asteroids Deluxe"
   },
 

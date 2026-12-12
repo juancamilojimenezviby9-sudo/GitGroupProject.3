@@ -1,1 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shooter games</title>
+    <link rel="stylesheet" href="../styles/main.css" />
+    <link rel="stylesheet" href="../styles/global.css" />
+    <link rel="stylesheet" href="../scripts/games.js"/>
+    <script src="./shooter.js" defer></script>
+    <script src="../scripts/games.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <h1 class="logo">SHOOTER GAMES</h1>
+
+        <nav class="navbar">
+            <ul class="nav-list">
+                <li>
+                    <a class="nav-link active" href="../index.html">Home</a>
+                </li>
+                <li>
+                    <a class="nav-link" href="../games-platformer/platform.html">
+                        Platformer Games</a>
+                </li>
+                <li>
+                    <a class="nav-link" href="../games-shooter/shooter.html">Shooter Games</a>
+                </li>
+                <li>
+                    <a class="nav-link" href="../games-puzzle/puzzle.html">Puzzle Games</a>
+                </li>
+                <li>
+                    <a class="nav-link" href="../about/about.html">About</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <div class="page-content">
+        <aside class="sidebar">
+            <h2 class="sidebar-title">Game Library</h2>
+
+            <ul class="sidebar-list" id="sidebar-list">
+                <li>
+                    <button class="sidebar-button" onclick="getItemById(games, `space-invaders`)">
+                        Faggot
+                    </button>
+                </li>
+
+                <li>
+                    <button class="sidebar-button" onclick="getItemById(games, `galaga`)">
+                        Martin
+                    </button>
+                </li>
+
+                <li>
+                    <button class="sidebar-button" onclick="getItemById(games, `asteroids`)">
+                        niggers
+                    </button>
+                </li>
+            </ul>
+
+        </aside>
+        <main class="main-content">
+            <div class="home-content">
+                <div class="home-intro">
+                    <h2 id="shooter-title">Welcome to Game Zone</h2>
+                    <p>Discover the world of classic arcade games.</p>
+                    <img id="preview" alt="preview of the image"/>
+                    <div class="home-stats">
+                        <div class="stat-card">
+                            <span class="stat-icon">🎮</span>
+                            <p  id="description">9 Games</p>
+                            
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-icon">👾</span>
+                            <p id="game-year">3 Genres</p>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-icon">⭐</span>
+                            <span>Endless Nostalgia</span>
+                        </div>
+                    </div>
+                    <p>Select a game from the sidebar to start exploring!</p>
+                </div>
+                <div class="home-illustration">
+                
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+
+
+
+
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 GAME ZONE. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
