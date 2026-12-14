@@ -59,6 +59,54 @@ function displayGame(game) {
   multiplayer.classList.add("multiplayer");
   infoBox.appendChild(multiplayer);
 
+  /*Additional information section*/
+
+  const additionalInfo = document.createElement("div");
+  additionalInfo.classList.add("additional-info");
+  additionalInfo.hidden = true;
+  infoBox.appendChild(additionalInfo);
+
+  /*Additional information developer*/
+  const developerInfo = document.createElement("p");
+  developerInfo.textContent = `Developer: ${game.developer}`;
+  additionalInfo.appendChild(developerInfo);
+
+  /*Additional information platforms*/
+  const platformInfo = document.createElement("p");
+  platformInfo.textContent = `Platforms: ${game.platforms.join(", ")}`;
+  additionalInfo.appendChild(platformInfo);
+
+  /*Additional information max players*/
+  const maxPlayersInfo = document.createElement("p");
+  maxPlayersInfo.textContent = `Max Players: ${game.maxPlayers === 1 ? "Single Player" : game.maxPlayers}`;
+  additionalInfo.appendChild(maxPlayersInfo);
+
+  /*Additional information high score*/
+  /* High Score information */
+
+  // 1. Sort the scores
+  const sortedScores = [...game.highscores].sort((a, b) => b.score - a.score);
+
+  // 2. Create the paragraph
+  const highScore = document.createElement("p");
+
+  // 3. Check if highscores exist
+  if (sortedScores.length > 0) {
+    // Assign highest score and player to textContent
+    highScore.textContent = `High Score: ${sortedScores[0].score} by ${sortedScores[0].player}`;
+  } else {
+    // Assign "No highscores yet" to textContent
+    highScore.textContent = "High Score: No highscores yet";
+  }
+  additionalInfo.appendChild(highScore);
+
+  // 4. Append the paragraph
+  additionalInfo.appendChild(highScore);
+  /*Additional information sequel*/
+  const sequelInfo = document.createElement("p");
+  sequelInfo.textContent = `Sequel: ${game.sequel ? game.sequel : "N/A"}`;
+  additionalInfo.appendChild(sequelInfo);
+
   /*Read More button*/
   const readMoreButton = document.createElement("button");
   readMoreButton.textContent = "Read More";
@@ -71,9 +119,11 @@ function displayGame(game) {
     if (isExpanded) {
       description.textContent = game.description;
       readMoreButton.textContent = "See Less";
+      additionalInfo.hidden = false;
     } else {
       description.textContent = game.description.slice(0, 150) + "...";
       readMoreButton.textContent = "Read More";
+      additionalInfo.hidden = true;
     }
   });
 }
