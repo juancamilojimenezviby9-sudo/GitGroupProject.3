@@ -25,9 +25,21 @@ const teamMembers = [
     image: "../assets/about-images/female-avatar.png",
   }];
 
-const sidebarButtons = document.querySelectorAll(".sidebar-button");
 const aboutContent = document.querySelector(".about-content");
+const sidebar = document.querySelector(".sidebar-list");
 const defaultContent = aboutContent.innerHTML;
+
+teamMembers.forEach((member) => {
+  const li = document.createElement('li');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = member.name;
+  button.classList.add('sidebar-button');
+  li.appendChild(button);
+  sidebar.appendChild(li);
+});
+
+const sidebarButtons = document.querySelectorAll(".sidebar-button");
 
 sidebarButtons.forEach((button) => {
 
