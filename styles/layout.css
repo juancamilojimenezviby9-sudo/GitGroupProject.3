@@ -10,6 +10,12 @@ body {
   align-items: stretch;
   padding: var(--space-24);
   background-color: var(--color-surface);
+
+  /* to keep sidebar width consistent in all pages */
+  .sidebar {
+    width: 260px;
+    flex-shrink: 0;
+  }
 }
 
 .main-content {
