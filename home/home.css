@@ -55,6 +55,47 @@
   font-size: var(--font-size-32);
 }
 
+/* GAME SUMMARY */
+.game-summary {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  font-family: var(--font-body);
+}
+
+.game-summary-title {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-32);
+  color: var(--color-brand);
+  text-align: center;
+  margin: 0 0 var(--space-24);
+}
+
+.game-summary-content {
+  display: flex;
+  align-items: center;
+  gap: var(--space-24);
+}
+
+.game-summary-image {
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+  border-radius: var(--radius-8);
+  border: var(--border-width) solid var(--color-border);
+}
+
+.game-summary-details {
+  flex: 1;
+  min-width: 0;
+  font-size: var(--font-size-16);
+  line-height: 1.6;
+}
+
+.game-summary-details a {
+  color: var(--color-brand);
+}
+
 /* HOME ILLUSTRATION */
 .home-illustration img {
   width: 100%;
@@ -84,5 +125,21 @@
 
   .home-intro p:last-child {
     margin-bottom: 0;
+  }
+
+  .game-summary-content {
+    flex-direction: column;
+  }
+
+  .game-summary-title {
+    font-size: var(--font-size-24);
+  }
+
+  .game-summary-details {
+    width: 100%;
+  }
+
+  .game-summary-image {
+    max-width: 200px;
   }
 }
