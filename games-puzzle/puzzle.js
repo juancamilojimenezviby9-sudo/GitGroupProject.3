@@ -5,14 +5,14 @@ const gameText = document.querySelector(".game-text")
 
 
 const bobbleGame = document.createElement("img")
-bobbleGame.src = `../assets/puzzle-images/puzzle-bobble.png`
+bobbleGame.src = `../assets/games-images/puzzle-images/puzzle-bobble.png`
 bobbleGame.style.display = "none"
 gameImageContainer.appendChild(bobbleGame)
 
 
 
 const lemmingsGame = document.createElement("img")
-lemmingsGame.src = `../assets/puzzle-images/lemmings.png`
+lemmingsGame.src = `../assets/games-images/puzzle-images/lemmings.png`
 lemmingsGame.style.display = "none"
 gameImageContainer.appendChild(lemmingsGame)
 
@@ -22,7 +22,7 @@ lemmingsGameTextContent.textContent = "Lemmings is a puzzle game where players g
 gameInfo.appendChild(lemmingsGameTextContent)*/
 
 const tetrisGame = document.createElement("img")
-tetrisGame.src = `../assets/puzzle-images/tetris.png`
+tetrisGame.src = `../assets/games-images/puzzle-images/tetris.png`
 tetrisGame.style.display = "none"
 gameImageContainer.appendChild(tetrisGame)
 
