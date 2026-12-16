@@ -97,7 +97,6 @@ function displayGame(game) {
     // Assign "No highscores yet" to textContent
     highScore.textContent = "High Score: No highscores yet";
   }
-  additionalInfo.appendChild(highScore);
 
   // 4. Append the paragraph
   additionalInfo.appendChild(highScore);
