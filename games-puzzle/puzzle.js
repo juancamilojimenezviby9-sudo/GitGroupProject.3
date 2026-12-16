@@ -31,15 +31,15 @@ function displayGame(game) {
   // Will generate image and game information here
   const gameDetails = document.createElement("div");
   gameDetails.classList.add("game-details");
-  const imageContainer = document.createElement("div");
-  imageContainer.classList.add("game-image");
+  const imagesContainer = document.createElement("div");
+  imagesContainer.classList.add("game-image");
   const infoBox = document.createElement("div");
   infoBox.classList.add("game-info");
   const image = document.createElement("img");
   image.src = `../assets/games-images/puzzle-images/${game.id}.png`;
   image.alt = game.title;
-  imageContainer.appendChild(image);
-  gameDetails.appendChild(imageContainer);
+  imagesContainer.appendChild(image);
+  gameDetails.appendChild(imagesContainer);
   const title = document.createElement("h2");
   title.textContent = game.title;
   infoBox.appendChild(title);
@@ -128,11 +128,39 @@ function displayGame(game) {
 
 function displayWelcome() {
   mainContent.innerHTML = "";
-  // Clear previous content
-  // Generate welcome heading and paragraph
+
+  /*Welcome container*/
+  const welcomeContainer = document.createElement("div");
+  welcomeContainer.classList.add("genre-welcome-container");
+
+  /* Welcome heading */
   const heading = document.createElement("h2");
   heading.textContent = "Welcome to Platformer Games!";
-  mainContent.appendChild(heading);
+  welcomeContainer.appendChild(heading);
+
+  /*Introduction paragraph*/
+  const introParagraph = document.createElement("p");
+  introParagraph.textContent =
+    "Here, you'll find a curated selection of classic and modern platformer games that have defined the genre. Explore the adventures of iconic characters, navigate challenging levels, and relive the nostalgia of pixel-perfect gameplay. Click on any game in the sidebar to learn more about it!";
+  welcomeContainer.appendChild(introParagraph);
+
+  /*Images container*/
+  const imageContainer = document.createElement("div");
+  imageContainer.classList.add("genre-welcome-images-container");
+
+  /*Generate game images dynamically*/
+  gameGenres.forEach((game) => {
+    const welcomeImage = document.createElement("img");
+    welcomeImage.src = `../assets/games-images/puzzle-images/${game.id}.png`;
+    welcomeImage.alt = game.title;
+    welcomeImage.classList.add("genre-welcome-image");
+    imageContainer.appendChild(welcomeImage);
+  });
+
+  welcomeContainer.appendChild(imageContainer);
+  mainContent.appendChild(welcomeContainer);
 }
+
 displayWelcome();
+
 
