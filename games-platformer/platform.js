@@ -14,11 +14,11 @@ platformerGames.forEach((game) => {
   button.addEventListener("click", () => {
     const isActive = button.classList.contains("active");
     if (!isActive) {
-      // Remove active class from all buttons
+      /*Remove active class from all buttons*/
       document.querySelectorAll(".sidebar-button").forEach((btn) => {
         btn.classList.remove("active");
       });
-      // Add active class to clicked button
+      /*Add active class to clicked button*/
       button.classList.add("active");
       displayGame(game);
     } else {
@@ -84,22 +84,22 @@ function displayGame(game) {
   /*Additional information high score*/
   /* High Score information */
 
-  // 1. Sort the scores
+  /* 1. Sort the scores */
   const sortedScores = [...game.highscores].sort((a, b) => b.score - a.score);
 
-  // 2. Create the paragraph
+  /* 2. Create the paragraph */
   const highScore = document.createElement("p");
 
-  // 3. Check if highscores exist
+  /* 3. Check if highscores exist */
   if (sortedScores.length > 0) {
-    // Assign highest score and player to textContent
+    /* Assign highest score and player to textContent */
     highScore.textContent = `High Score: ${sortedScores[0].score} by ${sortedScores[0].player}`;
   } else {
-    // Assign "No highscores yet" to textContent
+    /* Assign "No highscores yet" to textContent */
     highScore.textContent = "High Score: No highscores yet";
   }
 
-  // 4. Append the paragraph
+  /* 4. Append the paragraph */
   additionalInfo.appendChild(highScore);
   /*Additional information sequel*/
   const sequelInfo = document.createElement("p");
