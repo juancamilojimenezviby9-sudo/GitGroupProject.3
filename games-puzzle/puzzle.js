@@ -135,7 +135,7 @@ function displayWelcome() {
 
   /* Welcome heading */
   const heading = document.createElement("h2");
-  heading.textContent = "Welcome to Platformer Games!";
+  heading.textContent = "Welcome to Puzzle Games!";
   welcomeContainer.appendChild(heading);
 
   /*Introduction paragraph*/
