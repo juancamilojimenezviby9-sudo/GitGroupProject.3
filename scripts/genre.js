@@ -4,6 +4,16 @@ const genreGames = games.filter((game) => game.genre === currentGenre);
 
 const mainContent = document.querySelector(".main-content");
 
+const genreDescriptions = {
+  // Welcome descriptions for each game genre
+  platformer:
+    "Here, you'll find a curated selection of classic and modern platformer games that have defined the genre. Explore the adventures of iconic characters, navigate challenging levels, and relive the nostalgia of pixel-perfect gameplay.\n Click on any game in the sidebar to learn more about it! ",
+  shooter:
+    "Welcome to our shooter games page! Here, you can explore three classic arcade shooter games Space invadiors, Galaga and Asteroid. \nClick on any game in the sidebar to learn more about it!",
+  puzzle:
+    "Welcome to our puzzle games page! Here, you can explore three classic and entertaining puzzle games Lemmings, Tetris and puzzle bobble.\n Click on any game in the sidebar to learn more about it!",
+};
+
 genreGames.forEach((game) => {
   const li = document.createElement("li");
   const button = document.createElement("button");
@@ -144,7 +154,7 @@ function displayWelcome() {
 
   /*Introduction paragraph*/
   const introParagraph = document.createElement("p");
-  introParagraph.textContent = `Here, you'll find a curated selection of classic and modern ${currentGenre} games that have defined the genre. Explore the adventures of iconic characters, navigate challenging levels, and relive the nostalgia of pixel-perfect gameplay. Click on any game in the sidebar to learn more about it!`;
+  introParagraph.textContent = genreDescriptions[currentGenre];
   welcomeContainer.appendChild(introParagraph);
 
   /*Images container*/

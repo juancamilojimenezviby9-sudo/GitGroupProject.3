@@ -130,6 +130,7 @@
   font-size: var(--font-size-16);
   line-height: 1.6;
   margin: 0;
+  white-space: pre-line;
 }
 .genre-welcome-images-container {
   display: grid;
