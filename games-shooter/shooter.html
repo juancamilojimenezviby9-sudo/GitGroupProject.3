@@ -1,104 +1,52 @@
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>shooter games</title>
-    <link rel="stylesheet" href="../styles/main.css" />
-    <link rel="stylesheet" href="./shooter.css" />
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Zone</title>
+    <link rel="stylesheet" href="../styles/main.css"/>
     <script src="../scripts/games.js" defer></script>
-    <script src="./shooter.js" defer></script>
-</head>
-
-<body>
+    <script src="../scripts/genre.js" defer></script>
+  </head>
+  <body>
     <header class="header">
-        <h1 class="logo">SHOOTER GAMES</h1>
+      <h1 class="logo">GAME ZONE</h1>
 
-        <nav class="navbar">
-            <ul class="nav-list">
-                <li>
-                    <a class="nav-link" href="../index.html">Home</a>
-                </li>
-                <li>
-                    <a class="nav-link" href="../games-platformer/platform.html">Platformer Games</a>
-                </li>
-                <li>
-                    <a class="nav-link active">Shooter Games</a>
-                </li>
-                <li>
-                    <a class="nav-link" href="../games-puzzle/puzzle.html">Puzzle Games</a>
-                </li>
-                <li>
-                    <a class="nav-link" href="../about/about.html">About</a>
-                </li>
-            </ul>
-        </nav>
+      <nav class="navbar">
+        <ul class="nav-list">
+          <li>
+            <a class="nav-link" href="../index.html">Home</a>
+          </li>
+          <li>
+            <a class="nav-link" href="../games-platformer/platform.html">Platformer Games</a
+            >
+          </li>
+          <li>
+            <a class="nav-link active" href="./shooter.html">Shooter Games</a
+            >
+          </li>
+          <li>
+            <a class="nav-link" href="../games-puzzle/puzzle.html">Puzzle Games</a
+            >
+          </li>
+          <li>
+            <a class="nav-link" href="../about/about.html">About</a>
+          </li>
+        </ul>
+      </nav>
     </header>
     <div class="page-content">
-        <aside class="sidebar">
-            <h2 class="sidebar-title">Game Library</h2>
+      <aside class="sidebar">
+        <h2 class="sidebar-title">Game Library</h2>
 
-            <ul class="sidebar-list" id="sidebar-list">
-                <li>
-                    <button class="sidebar-button" onclick="getItemById(games, `space-invaders`)">
-                        <h2>space-invaders</h2>
-                    </button>
-                </li>
+        <ul class="sidebar-list" data-genre="shooter"></ul>
+      </aside>
 
-                <li>
-                    <button class="sidebar-button" onclick="getItemById(games, `galaga`)">
-                        <h2>galaga</h2>
-                    </button>
-                </li>
-
-                <li>
-                    <button class="sidebar-button" onclick="getItemById(games, `asteroids`)">
-                        <h2>Asteroids</h2>
-                    </button>
-                </li>
-            </ul>
-
-        </aside>
-        <main class="main-content">
-            <div class="home-content">
-
-                <div class="shooter-intro">
-                    <h2 id="shooter-title">Welcome to Game Zone</h2>
-                    <p id="console-platform">Discover the world of classic arcade games.</p>
-
-                    <div class="home-stats">
-                        <div class="stat-card">
-                            <span class="stat-icon">🎮</span>
-                            <p id="description">9 Games</p>
-                        </div>
-
-                        <div class="stat-card">
-                            <span class="stat-icon">👾</span>
-                            <p id="game-year">3 Genres</p>
-                        </div>
-
-                        <div class="stat-card">
-                            <span class="stat-icon">⭐</span>
-                            <p id="developer">Endless Nostalgia</p>
-                        </div>
-                    </div>
-
-                    <p id="highscore">Select a game from the sidebar to start exploring!</p>
-                </div>
-
-                <div class="shooter-illustration">
-                    <img id="welcome-image" src="./images/doom-retro.png" alt="Picture of Doom" />
-
-                    <img id="preview" alt="Preview of the selected game" />
-                </div>
-                <div class="read-more-button">
-                    <button class="read-more">Press me!</button>
-                </div> 
-            </div>
-        </main>
+      <main class="main-content"></main>
     </div>
-
     <footer class="footer">
-        <p>&copy; 2026 GAME ZONE. All rights reserved.</p>
+      <p>&copy; 2026 GAME ZONE. All rights reserved.</p>
     </footer>
-</body>
-
+  </body>
 </html>
+ 
