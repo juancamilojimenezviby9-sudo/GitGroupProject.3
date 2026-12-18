@@ -1,30 +1,30 @@
-🎮 Game Zone
+# 🎮 Game Zone
 
-📖 About the Project
+## 📖 About the Project
 
 Game Zone is an interactive retro arcade website developed as a team assignment for the Frontend Programming course at Futuregames.
 The website allows users to explore nine classic arcade games across three genres: Platformer, Shooter and Puzzle.
 
-✨ Features
+## ✨ Features
 
-Interactive Home page with game summaries.
-Three dedicated game genre pages.
-Dynamically generated sidebar navigation.
-Game information, multiplayer details and highscores.
-Expandable game descriptions.
-Interactive About Us page with team member profiles.
-Responsive layout for desktop, tablet and mobile devices.
-Retro arcade-inspired design.
+- Interactive Home page with game summaries.
+- Three dedicated game genre pages.
+- Dynamically generated sidebar navigation.
+- Game information, multiplayer details and highscores.
+- Expandable game descriptions.
+- Interactive About Us page with team member profiles.
+- Responsive layout for desktop, tablet and mobile devices.
+- Retro arcade-inspired design.
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
-HTML5
-CSS3
-Vanilla JavaScript
-Git and GitHub
-GitHub Projects
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Git and GitHub
+- GitHub Projects
 
-📁 Project Structure
+## 📁 Project Structure
 
 Game Zone/
 ├── about/
@@ -41,7 +41,7 @@ Game Zone/
 
 Shared JavaScript functionality is organised in the scripts folder, while shared styling, layouts and CSS variables are maintained in the styles folder.
 
-🚀 Getting Started
+## 🚀 Getting Started
 
 Clone or download the GitHub repository.
 git clone https://github.com/juancamilojimenezviby9-sudo/GitGroupProject.3.git
@@ -49,30 +49,30 @@ Open the project folder in Visual Studio Code.
 Open index.html using the Live Server extension or directly in a web browser.
 No additional project dependencies are required.
 
-👥 Team Members
+## 👥 Team Members
 
-Camilo
-Mandira
-Mohammed
-Swagatika
+- Camilo
+- Mandira
+- Mohammed
+- Swagatika
 
 Developed collaboratively by four Frontend Programming students at Futuregames. All team members contributed to the design, development, testing and project collaboration.
 
-🔄 Git Workflow
+## 🔄 Git Workflow
 
 Our team follows a collaborative Git workflow using:
-GitHub issues and project boards for task management.
-Separate feature branches for development.
-Meaningful commit messages.
-Pull requests for integrating changes.
-Peer reviews before merging into the main branch.
-Local testing and merge conflict resolution.
+- GitHub issues and project boards for task management.
+- Separate feature branches for development.
+- Meaningful commit messages.
+- Pull requests for integrating changes.
+- Peer reviews before merging into the main branch.
+- Local testing and merge conflict resolution.
 
-🌐 Live Website
+## 🌐 Live Website
 
 Deployment to GitHub Pages is pending.
 
-🎓 Academic Project
+## 🎓 Academic Project
 
 This project provides practical experience in frontend development, JavaScript fundamentals, responsive web design, version control and collaborative software development.
 
