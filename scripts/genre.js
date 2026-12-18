@@ -136,14 +136,15 @@ function displayWelcome() {
   welcomeContainer.classList.add("genre-welcome-container");
 
   /* Welcome heading */
+  const genreTitle =
+    currentGenre.charAt(0).toUpperCase() + currentGenre.slice(1);
   const heading = document.createElement("h2");
-  heading.textContent = `Welcome to ${currentGenre} Games!`;
+  heading.textContent = `Welcome to ${genreTitle} Games!`;
   welcomeContainer.appendChild(heading);
 
   /*Introduction paragraph*/
   const introParagraph = document.createElement("p");
-  introParagraph.textContent =
-    `Here, you'll find a curated selection of classic and modern ${currentGenre} games that have defined the genre. Explore the adventures of iconic characters, navigate challenging levels, and relive the nostalgia of pixel-perfect gameplay. Click on any game in the sidebar to learn more about it!`;
+  introParagraph.textContent = `Here, you'll find a curated selection of classic and modern ${currentGenre} games that have defined the genre. Explore the adventures of iconic characters, navigate challenging levels, and relive the nostalgia of pixel-perfect gameplay. Click on any game in the sidebar to learn more about it!`;
   welcomeContainer.appendChild(introParagraph);
 
   /*Images container*/
