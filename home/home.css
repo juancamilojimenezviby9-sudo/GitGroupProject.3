@@ -47,12 +47,16 @@
   border-radius: var(--radius-8);
   padding: var(--space-16);
   text-align: center;
-  font-family: var(--font-body);
-  font-size: var(--font-size-16);
+  font-family: var(--font-heading);
+  font-size: var(--font-size-20);
+  color: var(--color-brand);
+  box-shadow: 4px 4px 0 var(--color-border);
 }
 
 .stat-icon {
-  font-size: var(--font-size-32);
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
 }
 
 /* GAME SUMMARY */
@@ -117,10 +121,25 @@
   .home-intro {
     text-align: center;
     width: 100%;
+    min-width: 0;
   }
 
   .home-illustration {
     width: 100%;
+  }
+
+  .home-stats {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .stat-card {
+    width: 100%;
+  }
+
+  .stat-icon {
+    width: 80px;
+    height: 80px;
   }
 
   .home-intro p:last-child {
