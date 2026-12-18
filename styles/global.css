@@ -82,7 +82,7 @@
   padding: 0;
   margin: 0;
 }
-/* BUTTONS reuseed in side bar & read more */
+/* SHARED SIDEBAR AND READ MORE BUTTONS */
 .sidebar-button,
 .read-more-button {
   width: 100%;
