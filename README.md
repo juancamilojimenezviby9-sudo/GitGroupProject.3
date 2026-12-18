@@ -43,10 +43,11 @@ Shared JavaScript functionality is organised in the scripts folder, while shared
 
 ## 🚀 Getting Started
 
-Clone or download the GitHub repository.
-git clone https://github.com/juancamilojimenezviby9-sudo/GitGroupProject.3.git
-Open the project folder in Visual Studio Code.
-Open index.html using the Live Server extension or directly in a web browser.
+1. Clone or download the GitHub repository.
+   git clone https://github.com/juancamilojimenezviby9-sudo/GitGroupProject.3.git
+2. Open the project folder in Visual Studio Code.
+3. Open index.html using the Live Server extension or directly in a web browser.
+
 No additional project dependencies are required.
 
 ## 👥 Team Members
