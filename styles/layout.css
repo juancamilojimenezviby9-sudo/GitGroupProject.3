@@ -10,12 +10,11 @@ body {
   align-items: stretch;
   padding: var(--space-24);
   background: linear-gradient(135deg, #d6e8fa, var(--color-surface), #dce9f7);
-
-  /* to keep sidebar width consistent in all pages */
-  .sidebar {
-    width: 260px;
-    flex-shrink: 0;
-  }
+}
+/* to keep sidebar width consistent in all pages */
+.sidebar {
+  width: 260px;
+  flex-shrink: 0;
 }
 
 .main-content {
@@ -24,8 +23,7 @@ body {
   padding: var(--space-24);
 }
 
-/* Responsive selectors and properties */
-/* Adjust layout for tablets */
+/* Responsive layout for tablets and mobile devices */
 @media (max-width: 1024px) {
   .header {
     flex-direction: column;
@@ -35,12 +33,12 @@ body {
     flex-wrap: wrap;
     justify-content: center;
   }
-  /* Adjust layout for mobiles*/
+
   .page-content {
     flex-direction: column;
   }
   .sidebar {
-    width: 100%;
+    width: auto;
   }
   .sidebar-list {
     display: grid;

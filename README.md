@@ -62,6 +62,7 @@ Developed collaboratively by four Frontend Programming students at Futuregames. 
 ## 🔄 Git Workflow
 
 Our team follows a collaborative Git workflow using:
+
 - GitHub issues and project boards for task management.
 - Separate feature branches for development.
 - Meaningful commit messages.
@@ -76,5 +77,3 @@ Deployment to GitHub Pages is pending.
 ## 🎓 Academic Project
 
 This project provides practical experience in frontend development, JavaScript fundamentals, responsive web design, version control and collaborative software development.
-
-

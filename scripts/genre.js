@@ -92,7 +92,6 @@ function displayGame(game) {
   maxPlayersInfo.textContent = `Max Players: ${game.maxPlayers === 1 ? "Single Player" : game.maxPlayers}`;
   additionalInfo.appendChild(maxPlayersInfo);
 
-  /*Additional information high score*/
   /* High Score information */
 
   // 1. Sort the scores
