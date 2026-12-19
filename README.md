@@ -26,6 +26,7 @@ The website allows users to explore nine classic arcade games across three genre
 
 ## 📁 Project Structure
 
+```
 Game Zone/
 ├── about/
 ├── assets/
@@ -38,6 +39,7 @@ Game Zone/
 ├── .gitignore
 ├── index.html
 └── README.md
+```
 
 Shared JavaScript functionality is organised in the scripts folder, while shared styling, layouts and CSS variables are maintained in the styles folder.
 
@@ -72,7 +74,9 @@ Our team follows a collaborative Git workflow using:
 
 ## 🌐 Live Website
 
-Deployment to GitHub Pages is pending.
+Game Zone is published using GitHub Pages.
+
+[Explore Game Zone](https://juancamilojimenezviby9-sudo.github.io/GitGroupProject.3/index.html)
 
 ## 🎓 Academic Project
 
